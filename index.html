@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Товарное бюро</title>
+  <link href="style.css" rel="stylesheet">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="paper-head"><h1>Товарное бюро</h1><button id="open-add">Новый товар</button></header>
+    <div class="toolbar">
+      <form id="search"><label for="query">Поиск</label><div><input id="query" type="search"><button>Искать</button></div></form>
+      <label>Категория <select id="category"><option value="">Все</option></select></label>
+      <label>Сортировка <select id="order">
+        <option value="">Исходный порядок</option><option value="cheap">Цена по возрастанию</option><option value="dear">Цена по убыванию</option>
+        <option value="low">Рейтинг по возрастанию</option><option value="high">Рейтинг по убыванию</option>
+      </select></label>
+      <button id="reset">Сбросить фильтры</button>
+    </div>
+    <div class="list-head"><p id="status" role="status"></p><button id="retry" hidden>Повторить</button><label><input id="favorites" type="checkbox"> Только избранное</label></div>
+    <div class="table-wrap">
+      <table><thead><tr><th>Товар</th><th>Категория</th><th>Цена</th><th>Рейтинг</th><th>Избранное</th></tr></thead><tbody id="products"></tbody></table>
+    </div>
+    <button id="more" hidden>Загрузить ещё</button>
+  </main>
+  <dialog id="details" aria-labelledby="product-name">
+    <div class="sheet"><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+      <h2 id="product-name">Описание товара</h2><div id="product-info"></div>
+    </div>
+  </dialog>
+  <dialog id="entry" aria-labelledby="entry-name">
+    <div class="sheet"><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+      <h2 id="entry-name">Новая карточка</h2>
+      <form id="add" novalidate>
+        <label>Название <input name="title"><small data-error="title"></small></label>
+        <label>Цена <input name="price" type="number" step="any"><small data-error="price"></small></label>
+        <label>Категория <select name="category"><option value="">Выберите</option></select><small data-error="category"></small></label>
+        <label>Описание <textarea name="description" rows="3"></textarea><small data-error="description"></small></label>
+        <button>Сохранить товар</button>
+      </form>
+    </div>
+  </dialog>
+  <p id="add-status" role="status"></p>
+</body>
+</html>

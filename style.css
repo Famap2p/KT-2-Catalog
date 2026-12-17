@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: #faedce; color: #422817; margin: 0; font: 16px/1.45 Arial, sans-serif; }
+main { margin: auto; max-width: 1150px; padding: 18px 22px 40px; }
+.paper-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; border-block: 4px double #995631; padding: 10px 0; }
+h1 { margin: 0; font: bold clamp(29px, 6vw, 55px)/1 Georgia, serif; }
+h2 { font: bold 26px Georgia, serif; margin: 0 34px 14px 0; }
+.toolbar { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin: 14px 0 10px; }
+.toolbar label, .toolbar select, #add input, #add select, #add textarea, #add label { display: block; }
+.toolbar select { max-width: 100%; }
+button, select, input:not([type=checkbox]), textarea { color: #422817; padding: 7px 8px; border: 1px solid #ac7852; background: #fffaf0; font: inherit; }
+button { cursor: pointer; }
+#open-add, #search button, #add button { background: #803817; color: #fff8e9; }
+.list-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 7px; background: #eedbbb; }
+.list-head p { margin: 0; }
+.list-head label { margin-left: auto; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+thead { color: #fff7e2; background: #754324; }
+th, td { padding: 6px 9px; border-bottom: 1px solid #cfa984; }
+.entry { cursor: pointer; }
+.entry:nth-child(odd) { background: #fff8e8; }
+.item-name { display: flex; gap: 10px; align-items: center; min-width: 150px; }
+.item-name img { height: 46px; width: 50px; object-fit: contain; }
+.entry button[aria-pressed=true] { background: #edd2a1; }
+#more { margin-top: 12px; }
+dialog { padding: 0; width: min(525px, 94vw); border: 3px double #995631; background: #fff6e2; color: #422817; }
+dialog::backdrop { background: #301f15ad; }
+.sheet { padding: 20px; }
+.close { float: right; }
+#add input, #add select, #add textarea { width: 100%; }
+#add small { color: #982c29; display: block; min-height: 1.15em; }
+#add [aria-invalid=true] { border-color: #b13628; }
+#add-status:empty { display: none; }
+#add-status { position: fixed; bottom: 4px; right: 12px; padding: 7px 12px; background: #fff2d6; border: 1px solid #915429; }
